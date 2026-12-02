@@ -1,0 +1,36 @@
+# Visual Studio / IDE
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+TestResults/
+coverage/
+
+# NuGet
+*.nupkg
+.nuget/
+
+# Local secrets and environment files
+secrets.json
+*.secrets.json
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
